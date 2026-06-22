@@ -2,9 +2,8 @@
 
 A modern and responsive personal portfolio website built with React.js to showcase my skills, projects, experience, and contact information.
 
-## 🌐 Live Demo
-
-Coming Soon
+## 🌐 Live Link
+https://selva-portfolio-liard.vercel.app/
 
 ## ✨ Features
 
